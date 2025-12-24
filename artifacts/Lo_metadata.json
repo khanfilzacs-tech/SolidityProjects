@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/lottery.sol": "Lo"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/lottery.sol": {
+			"keccak256": "0x359389c4855466c3f50b4887844a1ebf942f65f98264b78e73eab2e0ce13f412",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3d2c2cf9617aecba61c878646895c61c32599a89d156c7562009a76a7a368db5",
+				"dweb:/ipfs/QmafPY2Qbs4iHKem5NpK18dvWX6kFfaCXWoDW495EutthX"
+			]
+		}
+	},
+	"version": 1
+}

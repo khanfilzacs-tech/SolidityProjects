@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/MyToken1.sol": "Name"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/MyToken1.sol": {
+			"keccak256": "0xee15c38588962f748c983918254c11bec89e5336a1f285609122aae56c70e401",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://0ad7939b91b1cc3e4baa5a30f707c0636f2e872bcbddeda08d171a3039f3932e",
+				"dweb:/ipfs/QmcPUftB4ypbASZAsNTfXuF8PEonQvpQhVLqp4zY3uqb82"
+			]
+		}
+	},
+	"version": 1
+}
